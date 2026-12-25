@@ -72,3 +72,4 @@ Just click the link below to open the website:
 ---
 
 *Made for fun, inspired by Vinland Saga.*
+*No AI involvement.*
