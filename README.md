@@ -1,0 +1,1 @@
+This is a project I did just for fun and it is a website that has a description and a small quiz about the anime and manga series, Vinland Saga. You can just open the website and read what's on the home page or just skip to the quiz straight ahead.
