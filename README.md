@@ -51,7 +51,7 @@ I also wanted to practice making websites with different pages.
 
 ![Mini Quiz](screenshots/quiz-page.png)
 
-**4. Quiz interaction and results**
+**4. Quiz**
 
 ![Quiz Results](screenshots/quiz-questions.png)
 
